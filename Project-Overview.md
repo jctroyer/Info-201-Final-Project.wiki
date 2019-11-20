@@ -53,7 +53,7 @@ This dataset can be found at: https://data.world/data-society/global-terrorism-d
 This dataset can be found at: https://www.kaggle.com/START-UMD/gtd
 
 ## 4.0 INFORMATION VISUALIZATIONS
-![Heatmap of world representing which countries have been impacted by terrorism](images/terrorism_impact.png)
+![](https://github.com/jctroyer/Info-201-Final-Project/blob/master/images/terrorism_impact.png)
 _Figure 1_. This graphic shows the impact of terrorism by country. By using progressing shades of red to differentiate how much each country is impacted on the world map, viewers can see trends of where terrorism has the largest influence by area. We hope to implement a similar data visualization to help users more easily pinpoint which regions of the world suffer most from terrorism and guide further research and exploration into why that may be. Our visualization might also allow the user to adjust the heatmap to view various aspects of terrorism by country such as cause.    
 
 ![Graph showing the global number of deaths by terrorism per year from 1998 to 2016](images/terrorism_deaths.jpg)  
