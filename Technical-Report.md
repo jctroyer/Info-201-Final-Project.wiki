@@ -135,7 +135,9 @@ See Appendix 1: Data Dictionary.
 
 **Map**
 
-For our first Information visualization we decided to do a map. We are fairly familiar with how to code a map in leaflet, so we assume creating a shiny app will not be as difficult. Data comes from areas of the world, so what better way to display it than a geographical map? A map visualization is a great way of showing the robusts data we have because of the number of variables we can show within. At a glance you can tell certain information about the data, if you wanted more variables or a more in depth analysis of the type of attack it is, you can easily switch the column that is being used by the code. In addition, you would be able to see more details if a region is clicked upon. 
+For our first Information visualization, we decided to do a map. We are fairly familiar with how to code a map in leaflet, so we assume creating a shiny app will not be as difficult. Data comes from areas of the world, so what better way to display it than a geographical map? A map visualization is a great way of showing the robusts data we have because of the number of variables we can show within. At a glance you can tell certain information about the data, if you wanted more variables or a more in depth analysis of the type of attack it is, you can easily switch the column that is being used by the code. In addition, you would be able to see more details if a region is clicked upon. 
+
+![](https://imgur.com/SKTdMZA)
 
 ## 5.0 TECHNICAL DESCRIPTION OF SHINY APPLICATION   
 
@@ -209,7 +211,7 @@ Link to Shiny App: https://jctroyer.shinyapps.io/Info-201-Final-Project/
 
 In this appendix you should describe the variables that make up your data set, including: The name of the variable, a description of its meaning, the data type, and the measurement type. A suggestion format is a table such as this: Variable Name Description Data Type Measurement Type … … … … 
 
-`r table`
+![](https://imgur.com/Hwbwn4v)
 
 ## APPENDIX 2: REFLECTIONS 
 
