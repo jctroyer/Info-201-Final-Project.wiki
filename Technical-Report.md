@@ -139,6 +139,10 @@ For our first Information visualization, we decided to do a map. We are fairly f
 
 ![](https://imgur.com/SKTdMZA.png)
 
+**Data Table** 
+
+For our second information visualization, we used a table. Our table displays 13 different information about the large data file. The 13 different information changes depending on which region of the world you choose. It displays both max and minimum of certain variables. Showing which areas are more prone to terror attacks and which areas are less likely to have an attack. There are a couple of numbers being displayed, mainly about the number of attacks in the extremes. The table also has the ability to search through the entries being presented, if you are looking for very specific data. This table will most likely be able to work with later iterations of the data as well, so it can be used in the future. 
+
 ## 5.0 TECHNICAL DESCRIPTION OF SHINY APPLICATION   
 
 ### 5.1 Loading the Data
